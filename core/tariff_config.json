@@ -1,0 +1,38 @@
+{
+  "config_version": "2026.2-nepra-prosumer",
+  "as_of_date": "2026-12-19",
+  "policy_cutoff_date": "2026-02-09",
+  "reference_note": "Indicative NEPRA/K-Electric planning assumptions; verify against latest S.R.O. and bill.",
+  "net_billing_agreement_years": 5,
+  "min_system_kw": 1.0,
+  "max_system_kw": 1000.0,
+  "nepra_concurrence_threshold_kw": 25.0,
+  "solar_sizing": {
+    "days_per_month": 30,
+    "peak_sun_hours": 5.0,
+    "performance_ratio": 0.80,
+    "default_daytime_share_pct": 50.0,
+    "surplus_warning_ratio": 0.35
+  },
+  "battery_sizing": {
+    "reference_outage_hours": 12.0,
+    "lifepo4_dod": 0.90,
+    "inverter_efficiency": 0.95
+  },
+  "rates_pkr_per_kwh": {
+    "legacy_net_metering_credit": 25.32,
+    "net_billing_export_buyback": 8.13,
+    "retail_import_domestic": 48.00,
+    "retail_import_commercial": 54.00,
+    "retail_import_industrial": 46.00
+  },
+  "fixed_floor_pkr_per_kw": {
+    "Home / Apartment": 200.0,
+    "Shop / Office (Commercial)": 550.0,
+    "Factory / Warehouse (Industrial)": 675.0
+  },
+  "power_factor": {
+    "threshold": 0.90,
+    "penalty_slope_pct_per_0_01": 2.0
+  }
+}
